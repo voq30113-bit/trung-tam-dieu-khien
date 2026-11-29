@@ -1,14 +1,16 @@
 {
-  "at": "2026-11-28T07:17:00+07:00",
+  "at": "2026-11-29T07:18:00+07:00",
   "mode": "sang",
-  "headline": "8 bot chạy ổn (bot website em vẫn chưa kiểm tra được), hôm nay anh cần làm 3 việc.",
+  "headline": "9 bot chạy ổn, hôm nay anh cần làm 4 việc.",
   "pending": 0,
   "bots": [
-    {"id": "xu-huong", "ok": false, "time": "", "note": "Tới 7h15 chưa có tệp hôm nay, ngày thứ 17 liền về muộn"},
+    {"id": "xu-huong", "ok": false, "time": "", "note": "Chưa có tệp hôm nay lúc 7h17, ngày thứ 18 liền về muộn"},
     {"id": "nghien-cuu", "ok": true, "time": "06:03", "note": ""},
-    {"id": "dh-sang", "ok": true, "time": "07:17", "note": ""}
+    {"id": "kich-ban", "ok": true, "time": "06:42", "note": ""},
+    {"id": "web", "ok": true, "time": "21:45", "note": "Lượt tối qua chạy xong; lượt 7h45 chưa tới giờ"},
+    {"id": "dh-sang", "ok": true, "time": "07:18", "note": ""}
   ],
-  "tasks": ["Sáng nay nhắn 1 khách đăng ký", "12h00 đăng Threads bài 1", "Khi rảnh: dán mã mới vào Apps Script và chạy guiLaiLink"],
+  "tasks": ["Sáng nay nhắn 1 khách đăng ký", "Kiểm tra kịch bản, thu âm và dựng video Chủ nhật", "19h00 đăng video YouTube", "12h00 đăng Threads", "Cài lại hệ thống khách đăng ký (3 phút)"],
   "lead": {"tong": 1, "moi": 0, "canNhan": 1},
-  "note": ""
+  "note": "Chủ nhật: có phần nhìn lại tuần trong email"
 }

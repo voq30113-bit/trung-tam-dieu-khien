@@ -1,16 +1,17 @@
 {
-  "at": "2026-11-29T07:18:00+07:00",
+  "at": "2026-11-30T07:26:00+07:00",
   "mode": "sang",
-  "headline": "9 bot chạy ổn, hôm nay anh cần làm 4 việc.",
-  "pending": 0,
+  "headline": "9 bot chạy ổn, hôm nay anh cần làm 8 việc.",
+  "pending": 1,
   "bots": [
-    {"id": "xu-huong", "ok": false, "time": "", "note": "Chưa có tệp hôm nay lúc 7h17, ngày thứ 18 liền về muộn"},
+    {"id": "vi-mo", "ok": true, "time": "20:51", "note": "Báo cáo tuần về tối Chủ nhật 29/11"},
+    {"id": "xu-huong", "ok": false, "time": "", "note": "Chưa có tệp tín hiệu 30/11 lúc 7h24, ngày thứ 19 liền về muộn"},
     {"id": "nghien-cuu", "ok": true, "time": "06:03", "note": ""},
-    {"id": "kich-ban", "ok": true, "time": "06:42", "note": ""},
-    {"id": "web", "ok": true, "time": "21:45", "note": "Lượt tối qua chạy xong; lượt 7h45 chưa tới giờ"},
-    {"id": "dh-sang", "ok": true, "time": "07:18", "note": ""}
+    {"id": "diem-tin", "ok": true, "time": "07:21", "note": "Về sau giờ gửi Zalo 7h05"},
+    {"id": "nhan-dinh", "ok": true, "time": "07:21", "note": "Về sau giờ gửi Zalo 7h05"},
+    {"id": "dh-sang", "ok": true, "time": "07:26", "note": ""}
   ],
-  "tasks": ["Sáng nay nhắn 1 khách đăng ký", "Kiểm tra kịch bản, thu âm và dựng video Chủ nhật", "19h00 đăng video YouTube", "12h00 đăng Threads", "Cài lại hệ thống khách đăng ký (3 phút)"],
+  "tasks": ["Copy Nhận định vào Zalo", "8h Nhắn 1 khách đăng ký", "Trước 8h45 duyệt bài 1", "12h Đăng Threads", "16h45 Quay video TikTok tổng kết phiên", "19h30 thông báo live, 20h livestream", "20h30 Đăng Threads sau live", "Làm ý A: chạy guiLaiLink trong Apps Script"],
   "lead": {"tong": 1, "moi": 0, "canNhan": 1},
-  "note": "Chủ nhật: có phần nhìn lại tuần trong email"
+  "note": ""
 }

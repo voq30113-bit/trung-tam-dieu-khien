@@ -1,17 +1,20 @@
 {
-  "at": "2026-12-03T07:24:00+07:00",
-  "mode": "sang",
-  "headline": "9 bot chạy ổn, hôm nay anh cần làm 8 việc.",
+  "at": "2026-12-03T17:42:00+07:00",
+  "mode": "chieu",
+  "headline": "9 bot chạy ổn, tối nay anh cần làm 6 việc.",
   "pending": 1,
   "bots": [
-    {"id": "xu-huong", "ok": false, "time": "", "note": "Chưa có tệp tín hiệu hôm nay lúc 7h23 (tệp hôm qua về 23h09). Ngày thứ 22 liền về muộn."},
+    {"id": "xu-huong", "ok": false, "time": "", "note": "Tới 17h40 vẫn chưa có tệp tín hiệu hôm nay."},
     {"id": "nghien-cuu", "ok": true, "time": "06:03", "note": ""},
     {"id": "kich-ban", "ok": true, "time": "06:42", "note": ""},
     {"id": "nhan-dinh", "ok": true, "time": "07:19", "note": ""},
     {"id": "diem-tin", "ok": true, "time": "07:20", "note": ""},
-    {"id": "dh-sang", "ok": true, "time": "07:24", "note": ""}
+    {"id": "dh-sang", "ok": true, "time": "07:24", "note": ""},
+    {"id": "tong-ket", "ok": true, "time": "16:46", "note": ""},
+    {"id": "tim-khach", "ok": true, "time": "17:26", "note": ""},
+    {"id": "dh-chieu", "ok": true, "time": "17:42", "note": ""}
   ],
-  "tasks": ["Ngay khi đọc: copy Nhận định vào Zalo", "8h nhắn 1 khách đăng ký", "Trước 8h45 duyệt bài Facebook 1", "12h đăng Threads bài 3", "Thu âm, dựng video Thứ Năm, 19h đăng YouTube", "16h45 quay video TikTok tổng kết phiên", "19h30 thông báo live, 20h livestream", "20h30 đăng Threads bài 4"],
+  "tasks": ["Copy tổng kết phiên vào Zalo", "Quay video TikTok tổng kết phiên", "Trước 19h30 duyệt bài Facebook tổng kết", "Đăng Threads tổng kết", "19h đăng video YouTube Thứ Năm", "19h30 thông báo live, 20h livestream", "20h30 đăng Threads kiến thức"],
   "lead": {"tong": 1, "moi": 0, "canNhan": 1},
   "note": ""
 }

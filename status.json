@@ -1,20 +1,16 @@
 {
-  "at": "2026-12-03T17:42:00+07:00",
-  "mode": "chieu",
-  "headline": "9 bot chạy ổn, tối nay anh cần làm 6 việc.",
+  "at": "2026-12-04T07:24:00+07:00",
+  "mode": "sang",
+  "headline": "9 bot chạy ổn, hôm nay anh cần làm 7 việc.",
   "pending": 1,
   "bots": [
-    {"id": "xu-huong", "ok": false, "time": "", "note": "Tới 17h40 vẫn chưa có tệp tín hiệu hôm nay."},
-    {"id": "nghien-cuu", "ok": true, "time": "06:03", "note": ""},
-    {"id": "kich-ban", "ok": true, "time": "06:42", "note": ""},
-    {"id": "nhan-dinh", "ok": true, "time": "07:19", "note": ""},
-    {"id": "diem-tin", "ok": true, "time": "07:20", "note": ""},
-    {"id": "dh-sang", "ok": true, "time": "07:24", "note": ""},
-    {"id": "tong-ket", "ok": true, "time": "16:46", "note": ""},
-    {"id": "tim-khach", "ok": true, "time": "17:26", "note": ""},
-    {"id": "dh-chieu", "ok": true, "time": "17:42", "note": ""}
+    {"id": "xu-huong", "ok": true, "time": "03:34", "note": "Về đúng giờ"},
+    {"id": "nghien-cuu", "ok": true, "time": "06:02", "note": ""},
+    {"id": "diem-tin", "ok": true, "time": "07:15", "note": "Có một chỗ số liệu bị đảo, đã ghi trong email sáng"},
+    {"id": "nhan-dinh", "ok": true, "time": "07:20", "note": ""},
+    {"id": "dh-sang", "ok": true, "time": "07:24", "note": ""}
   ],
-  "tasks": ["Copy tổng kết phiên vào Zalo", "Quay video TikTok tổng kết phiên", "Trước 19h30 duyệt bài Facebook tổng kết", "Đăng Threads tổng kết", "19h đăng video YouTube Thứ Năm", "19h30 thông báo live, 20h livestream", "20h30 đăng Threads kiến thức"],
+  "tasks": ["Copy Nhận định vào Zalo", "8h Nhắn 1 khách đăng ký", "Trước 8h45 duyệt bài 1", "12h Đăng Threads bài 3", "16h45 Quay video tổng kết TikTok", "19h30 Thông báo live, 20h livestream Tổng kết tuần", "20h30 Đăng Threads bài 4"],
   "lead": {"tong": 1, "moi": 0, "canNhan": 1},
   "note": ""
 }
